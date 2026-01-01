@@ -1,0 +1,1 @@
+The House Price Prediction project is a Python-based machine learning application developed to predict house prices using historical data and feature-based analysis. The primary objective of this project is not to focus on advanced model optimization.
